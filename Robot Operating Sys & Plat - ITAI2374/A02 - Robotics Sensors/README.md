@@ -1,4 +1,4 @@
-# Assignment 02 – Robot Sensors One-Pager
+# Assignment 02 – Robot Sensors
 
 ## Overview
 
