@@ -18,14 +18,13 @@ After troubleshooting and configuration adjustments, the group successfully demo
 
 Video documentation demonstrates the live camera feed and the robot's tracking behavior.
 
-## Reference Implementations
+## Reference Implementation
 
-The `code/` directory contains official SunFounder Python examples related to the laboratory activities:
+The `code/` directory contains the following official SunFounder Python example:
 
 | File | Description |
 | --- | --- |
-| `7_face_track.py` | Real-time face detection and head tracking. |
-| `preset_actions.py` | Supporting module for predefined robotic actions. |
+| `7_face_track.py` | Real-time face detection, visual tracking, and coordinated head movement. |
 
 ## Dependencies
 
@@ -36,11 +35,17 @@ The `code/` directory contains official SunFounder Python examples related to th
 - SunFounder Robot HAT library
 - SunFounder Vilib library
 - PiDog camera module
+- `preset_actions.py` supporting module
+
+The reference script requires the `preset_actions.py` module, which provides the `bark` function. This supporting module is not included in this repository and must be available in the official SunFounder example environment.
 
 ## How to Run
 
-After completing the hardware and software setup according to the official SunFounder documentation, navigate to the `code/` directory and execute:
+Complete the hardware and software setup according to the official SunFounder documentation.
 
+Ensure that all required libraries and supporting modules are available. Navigate to the official PiDog examples directory and execute:
+
+    cd ~/pidog/examples
     sudo python3 7_face_track.py
 
 To access the live camera feed, open the following address in a browser connected to the same network:
@@ -58,11 +63,11 @@ Press Ctrl+C to stop the program.
 
 ## Code Attribution
 
-The Python scripts included in this laboratory are official SunFounder PiDog reference implementations selected based on the activities performed during the lab.
+The Python script included in this laboratory is an official SunFounder PiDog reference implementation selected based on the activities performed during the lab.
 
-The laboratory activities were conducted collaboratively. The included scripts are provided for educational and technical reference and are not presented as original individual work.
+The laboratory activities were conducted collaboratively, with code execution performed by a group member. The included script is provided for educational and technical reference and is not presented as original individual work.
 
-The exact scripts and versions executed during the laboratory could not be independently verified.
+The exact script version executed during the laboratory could not be independently verified.
 
 Copyright belongs to the original authors. The source code is distributed under the GNU General Public License v2.0 (GPL-2.0).
 
