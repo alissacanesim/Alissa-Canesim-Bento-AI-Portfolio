@@ -66,10 +66,6 @@ This lab explores efficient data pipelines, architecture-specific preprocessing 
 
 Open the notebook in Google Colab and execute the cells sequentially. The required datasets are loaded automatically.
 
-## Files
-
-- [Jupyter Notebook](./L09-Optimizing-Data-Pipelines-for-CNNs.ipynb)
-
 ## Attribution
 
 Completed individually as part of ITAI 2377 using an instructor-provided notebook template. AI assistance is documented in the notebook.
