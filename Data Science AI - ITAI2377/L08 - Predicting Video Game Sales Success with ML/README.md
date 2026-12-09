@@ -57,11 +57,6 @@ A reliable pre-release prediction model would require removing sales-related fea
 
 Open the Jupyter Notebook in Google Colab and execute all cells sequentially. The dataset is downloaded automatically.
 
-## Files
-
-- [Jupyter Notebook](./L08-Video-Game-Sales-Prediction.ipynb)
-- [Reflective Journal](./L08-Reflective-Journal.pdf)
-
 ## Attribution
 
 Completed individually as part of ITAI 2377 using an instructor-provided notebook template.
