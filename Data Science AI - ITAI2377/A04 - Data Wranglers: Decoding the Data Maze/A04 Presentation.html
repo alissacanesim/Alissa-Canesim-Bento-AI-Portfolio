@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>02Red Panda — Customer Profiles</title>
+<style>
+  :root {
+    --navy: #1a3a5c;
+    --navy-deep: #14304e;
+    --teal: #008080;
+    --coral: #c45a3c;
+    --cream: #f5f2ec;
+    --ink: #1e1e1e;
+    --muted: #a0bed2;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; background: #0b1624; color: white; font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+  .deck { height: 100%; width: 100%; position: relative; overflow: hidden; }
+  .slide {
+    display: none; height: 100%; width: 100%; padding: 4.5vh 5vw 8vh;
+    flex-direction: column; justify-content: center;
+  }
+  .slide.active { display: flex; }
+  .slide.dark { background: linear-gradient(145deg, #1a3a5c 0%, #0f2438 100%); }
+  .slide.light { background: var(--cream); color: var(--ink); }
+  .kicker { font-size: clamp(14px, 1.6vw, 18px); letter-spacing: 0.04em; color: var(--muted); margin-bottom: 1.2rem; }
+  .slide.light .kicker { color: #5a738a; }
+  h1 { font-size: clamp(36px, 5.2vw, 64px); line-height: 1.08; margin-bottom: 1rem; max-width: 18ch; }
+  h2 { font-size: clamp(28px, 3.6vw, 44px); color: var(--navy); margin-bottom: 1.4rem; }
+  .slide.dark h2 { color: white; }
+  .lede { font-size: clamp(18px, 2.2vw, 26px); line-height: 1.35; max-width: 40ch; color: #dce6ee; }
+  .slide.light .lede { color: var(--navy); max-width: 60ch; }
+  .members { position: absolute; left: 5vw; bottom: 3.5vh; font-size: 14px; color: var(--muted); }
+  .nav {
+    position: fixed; right: 2vw; bottom: 2.5vh; display: flex; gap: 0.5rem; align-items: center;
+    z-index: 20; font-size: 14px; color: #9bb4c8;
+  }
+  .nav button {
+    background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.25);
+    color: white; border-radius: 999px; padding: 0.45rem 0.9rem; cursor: pointer;
+  }
+  .cards { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1vw; margin-top: 0.5rem; }
+  .card {
+    background: white; border: 1px solid #1a3a5c; border-radius: 14px;
+    padding: 1.2rem 0.8rem; text-align: center; min-height: 38vh;
+    display: flex; flex-direction: column; gap: 0.7rem; justify-content: flex-start;
+  }
+  .card .num { font-size: clamp(28px, 3.4vw, 42px); font-weight: 700; color: var(--coral); }
+  .card .title { font-weight: 700; color: var(--navy); font-size: clamp(14px, 1.4vw, 18px); }
+  .card .detail { font-size: clamp(12px, 1.15vw, 15px); color: #333; line-height: 1.35; }
+  .pipeline { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.8vw; margin: 0.4rem 0 1.4rem; }
+  .step {
+    background: var(--navy); color: white; border-radius: 14px; padding: 1.1rem 0.8rem;
+    text-align: center; min-height: 22vh;
+  }
+  .step strong { display: block; font-size: clamp(15px, 1.5vw, 19px); margin-bottom: 0.6rem; }
+  .step span { display: block; font-size: clamp(12px, 1.15vw, 15px); color: #d2e1ec; line-height: 1.35; }
+  .bullets { list-style: none; display: grid; gap: 0.55rem; font-size: clamp(15px, 1.5vw, 18px); color: #243447; }
+  .outcomes { display: grid; gap: 1.1vh; }
+  .outcome {
+    background: white; border: 1px solid var(--navy); border-radius: 14px;
+    padding: 1.2rem 1.4rem;
+  }
+  .outcome h3 { color: var(--teal); font-size: clamp(18px, 2vw, 24px); margin-bottom: 0.35rem; }
+  .outcome p { font-size: clamp(15px, 1.5vw, 18px); line-height: 1.35; }
+  .asks { display: grid; gap: 1.1vh; }
+  .ask {
+    background: var(--navy-deep); border-radius: 14px; padding: 1.15rem 1.4rem;
+  }
+  .ask h3 { color: #78d2c8; font-size: clamp(16px, 1.7vw, 20px); margin-bottom: 0.35rem; }
+  .ask p { font-size: clamp(15px, 1.5vw, 18px); line-height: 1.35; color: #f0f5f9; }
+  .closing { margin-top: 1.4rem; font-size: clamp(14px, 1.4vw, 17px); color: #b4c8d7; max-width: 55ch; }
+  .hint { position: fixed; left: 5vw; bottom: 2.5vh; font-size: 13px; color: #7f96aa; z-index: 20; }
+  @media (max-width: 900px) {
+    .cards, .pipeline { grid-template-columns: 1fr 1fr; }
+    .card { min-height: auto; }
+  }
+</style>
+</head>
+<body>
+<div class="deck" id="deck">
+
+  <section class="slide dark active" data-slide="1">
+    <div class="kicker">02Red Panda · ITAI 2377 · Customer Profiles</div>
+    <h1>The box arrives.</h1>
+    <p class="lede">12 million subscribers. 40 columns. Almost no documentation.<br/>Before we predict churn, we decide what the model is allowed to learn.</p>
+    <div class="members">Alissa Canesim Bento · Denae Faith Liong · Kaito Raymundo · Sahan Kurt</div>
+  </section>
+
+  <section class="slide light" data-slide="2">
+    <h2>What we found in customer profiles</h2>
+    <div class="cards">
+      <div class="card"><div class="num">16%</div><div class="title">Missing ages</div><div class="detail">~1.9M blank rows plus 0 / 999 sentinels</div></div>
+      <div class="card"><div class="num">40+</div><div class="title">Texas spellings</div><div class="detail">50,000+ unique location strings</div></div>
+      <div class="card"><div class="num">20→3</div><div class="title">Plan labels</div><div class="detail">Premium / PREM / Gold collapse to 3 tiers</div></div>
+      <div class="card"><div class="num">3%</div><div class="title">Duplicate humans</div><div class="detail">~360K near-duplicate accounts</div></div>
+      <div class="card"><div class="num">0.5–2%</div><div class="title">Impossible values</div><div class="detail">Age 147, fee 9999, contradictory dates</div></div>
+    </div>
+    <p class="lede" style="margin-top:1.2rem;">These are not typos we can shrug at — each one changes what the model learns.</p>
+  </section>
+
+  <section class="slide light" data-slide="3">
+    <h2>What we did about it</h2>
+    <div class="pipeline">
+      <div class="step"><strong>1. Validate</strong><span>Flag impossible ages, fees, and date pairs</span></div>
+      <div class="step"><strong>2. Deduplicate</strong><span>Resolve one human before any split</span></div>
+      <div class="step"><strong>3. Split</strong><span>Hold out test data before fitting</span></div>
+      <div class="step"><strong>4. Fit on train</strong><span>Impute, encode, scale on train only</span></div>
+      <div class="step"><strong>5. Apply</strong><span>Same transforms to validation and test</span></div>
+    </div>
+    <ul class="bullets">
+      <li>Ages: group median + age_was_missing flag</li>
+      <li>Locations: USPS state codes + smoothed city churn encoding</li>
+      <li>Plans / payments: controlled vocabulary → ordinal / one-hot</li>
+      <li>Outliers: quarantine log + winsorize + train-only scaling</li>
+    </ul>
+  </section>
+
+  <section class="slide light" data-slide="4">
+    <h2>Why the model is better for it</h2>
+    <div class="outcomes">
+      <div class="outcome"><h3>Keep the signal</h3><p>Retain ~16% more training rows instead of dropping incomplete ages — and teach the network that missingness itself predicts churn.</p></div>
+      <div class="outcome"><h3>Shrink the noise</h3><p>Collapse 50,000+ location strings into clean state and city features so the input layer is smaller, faster, and less overfit.</p></div>
+      <div class="outcome"><h3>Trust the score</h3><p>Deduplicate before the split and fit statistics on train only, so validation accuracy matches what you will see in production.</p></div>
+    </div>
+  </section>
+
+  <section class="slide dark" data-slide="5">
+    <h2>The ask</h2>
+    <div class="asks">
+      <div class="ask"><h3>Product / Signup</h3><p>Stop storing age as 0 or 999. Make the field optional or validate it at capture.</p></div>
+      <div class="ask"><h3>Catalog / Billing</h3><p>Give us the 2023 plan rebrand mapping in writing so Premium, Gold, and Family Plus stop being a guessing game.</p></div>
+      <div class="ask"><h3>Data Engineering</h3><p>Keep the quarantine log as a standing quality report — every bad row we caught is still being produced today.</p></div>
+    </div>
+    <p class="closing">A deep learning model can only learn from what it is given. Preprocessing decides what it is given.</p>
+  </section>
+
+</div>
+
+<div class="hint">Arrow keys or click Next · Press F for fullscreen</div>
+<div class="nav">
+  <span id="counter">1 / 5</span>
+  <button type="button" id="prev">Prev</button>
+  <button type="button" id="next">Next</button>
+</div>
+
+<script>
+  const slides = [...document.querySelectorAll('.slide')];
+  let i = 0;
+  function show(n) {
+    i = (n + slides.length) % slides.length;
+    slides.forEach((s, idx) => s.classList.toggle('active', idx === i));
+    document.getElementById('counter').textContent = (i + 1) + ' / ' + slides.length;
+  }
+  document.getElementById('prev').onclick = () => show(i - 1);
+  document.getElementById('next').onclick = () => show(i + 1);
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown') show(i + 1);
+    if (e.key === 'ArrowLeft' || e.key === 'PageUp') show(i - 1);
+    if (e.key === 'f' || e.key === 'F') document.documentElement.requestFullscreen?.();
+  });
+</script>
+</body>
+</html>
