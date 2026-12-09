@@ -1,88 +1,43 @@
-# Alissa Canesim Bento – AI Portfolio
+
+# Alissa Canesim Bento | AI Portfolio
 
 ## About Me
 
-I am an Artificial Intelligence student at Houston City College, pursuing an Associate of Applied Science in Artificial Intelligence. My primary interests include AI governance, responsible AI, computer vision, and the evaluation of AI systems.
+I am an Artificial Intelligence student at Houston City College (HCC), pursuing an Associate of Applied Science (A.A.S.), with expected graduation in May 2027. I also hold a degree in Languages and Literature from Brazil.
 
-This portfolio showcases coursework, technical assignments, case studies, and projects completed throughout my studies in the AI and Robotics program. It reflects both my technical experience with AI tools and my interest in understanding how artificial intelligence can be applied responsibly across different industries.
+My professional interests include AI Ethics, AI Governance, and Responsible AI, combining technical knowledge with critical thinking and an interdisciplinary perspective.
 
-Additional courses and projects will be added as my academic and professional experience continues to grow.
+## About This Portfolio
 
-## Technical and Professional Skills
-
-- Python
-- Jupyter Notebook
-- Google Colab
-- Computer Vision
-- Image Processing
-- Object Detection
-- Vision-Language Models
-- Prompt Engineering
-- Model Evaluation
-- AI Auditing
-- AI Governance
-- Responsible AI
-- Explainable AI
-- AI Ethics and Risk Analysis
-- Technical Research
-- Case Study Analysis
-- Technical Writing
-- Hugging Face Transformers
-- Ultralytics YOLO
-- Pillow
-- GitHub
+This repository showcases my academic journey in Applied AI and Robotics through practical projects, programming implementations, research, and case studies.
 
 ## Courses and Projects
 
-### Computer Vision for AI – ITAI 1378
+| Course | Focus |
+|---|---|
+| [Computer Vision – ITAI 1378](./Computer-Vision-ITAI1378/) | Image processing, object detection, multimodal AI, and model evaluation. |
+| [AI Applications – ITAI 2372](./AI%20Applications%20-%20ITAI2372/) | Real-world AI applications, case studies, ethics, and governance. |
+| [Data Science – ITAI 2377](./Data%20Science%20AI%20-%20ITAI2377/) | Data analysis, preprocessing, visualization, and data quality. |
+| [Robotics – ITAI 2374](./Robot%20Operating%20Sys%20%26%20Plat%20-%20ITAI2374/) | Hardware and software integration, sensors, autonomous navigation, and LLM integration. |
 
-This course explores computer vision concepts and applications, including image processing, feature extraction, object detection, image classification, vision transformers, and multimodal AI systems.
+## Skills and Technologies
 
-[View Computer Vision coursework](./Computer-Vision-ITAI1378/)
+- **Programming:** Python, Jupyter Notebook, Google Colab, GitHub.
+- **Data Science:** Pandas, NumPy, data preprocessing, visualization, and model evaluation.
+- **Computer Vision:** Image processing, YOLO, vision-language models, and OCR.
+- **Robotics:** Raspberry Pi 5, SunFounder PiDog, sensor integration, and Flask.
+- **Professional Skills:** Critical thinking, research, technical writing, problem-solving, and collaboration.
 
-The coursework includes practical activities involving:
+## Professional Goals
 
-- Image processing and analysis
-- Object detection
-- Image segmentation
-- Vision-Language Models
-- Visual Question Answering
-- OCR and document understanding
-- Accessibility-focused alt text generation
-- Hallucination testing and AI auditing
-- Model evaluation
-
-### AI Applications and Case Histories – ITAI 2372
-
-This course examines real-world applications of artificial intelligence across multiple industries through research, case studies, and critical analysis.
-
-[View AI Applications coursework](./AI-Applications-ITAI2372/)
-
-The coursework includes assignments and case studies involving:
-
-- Recent advancements and future trends in AI
-- AI applications in healthcare and agriculture
-- AI in finance
-- Smart cities
-- Entertainment and media
-- AI ethics and societal implications
-- Government and public-sector AI
-- Manufacturing and predictive maintenance
-- Artificial General Intelligence
-- AI governance and responsible AI
-- Explainable AI
-- Research-based innovation proposals
-
-## Repository Structure
-
-```text
-AI-Portfolio/
-├── README.md
-├── Computer-Vision-ITAI1378/
-└── AI-Applications-ITAI2372/
-```
+I aim to contribute to the development and evaluation of reliable, transparent, and responsible AI systems, with a particular interest in AI ethics and governance.
 
 ## Contact
 
-- **LinkedIn:** https://www.linkedin.com/in/alissacanesim/
+- [LinkedIn – Alissa Canesim Bento](https://www.linkedin.com/in/alissacanesim/)
+
+---
+
+This portfolio is continuously updated as I progress through my academic and professional journey.
+/alissacanesim/
 - **Email:** alissacanesim@gmail.com
