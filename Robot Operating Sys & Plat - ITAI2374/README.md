@@ -1,72 +1,52 @@
-# Robot Operating Systems & Platform
 
-**Course:** ITAI 2374  
-**Institution:** Houston City College  
-**Program:** Associate of Applied Science in Artificial Intelligence  
-**Semester:** Fall 2026  
-**Student:** Alissa Canesim Bento
+# Robot Operating Systems & Platform – ITAI 2374
 
-## Overview
+## Course Overview
 
-This repository documents my academic and practical work throughout the Robot Operating Systems & Platform course.
+This course explores the integration of robotic hardware and software, with an emphasis on motion control, sensor integration, computer vision, speech recognition, and AI-powered human-robot interaction using the SunFounder PiDog platform.
 
-The course focused on robotic hardware and software integration, sensor-driven behavior, motion control, computer vision, speech recognition, and AI-powered robotic interaction using the SunFounder PiDog platform.
+## Projects and Activities
 
-The portfolio includes individual assignments, collaborative laboratory activities, project documentation, source code, and multimedia demonstrations.
+| Activity | Topic |
+|---|---|
+| A01–A04 | Robotics Concepts, Sensors, and Hardware Architecture |
+| L01–L12 | Robotic Assembly, Calibration, Motion Control, Sensor Integration, and AI Interaction |
+| Midterm (P01) | Robotic Motion and Sensor-Driven Interaction |
+| Final (P02) | PiDog Interactive Yoga Student |
 
-## Technologies and Tools
-
-- Python
-- Raspberry Pi 5
-- Raspberry Pi OS
-- SunFounder PiDog
-- Robot HAT
-- Vilib
-- SpeechRecognition
-- gTTS
-- Pygame
-- Computer Vision
-- Robotic Sensors and Actuators
-- SSH and Remote Robot Control
-- Git and GitHub
-
-## Portfolio Organization
-
-| Category | Description |
-| --- | --- |
-| Assignments (A01–A04) | Robotics concepts, sensors, hardware architecture, and technical research. |
-| Laboratories (L01–L12) | Hands-on robotic assembly, calibration, motion control, sensor integration, and AI-driven interaction. |
-| Midterm Project (P01) | Demonstration of robotic motion, face tracking, and sensor-driven behavior. |
-| Final Project (P02) | Original interactive robotic application integrating perception, speech, sensors, and motion. |
-
-## Featured Projects
-
-### [PiDog Interactive Yoga Student](./P02%20-%20Interactive%20Yoga%20Student/)
+## Featured Project – PiDog Interactive Yoga Student
 
 An original robotic application that transforms PiDog into an interactive yoga student capable of detecting human presence, responding to spoken instructions, performing guided exercises, and providing audiovisual feedback.
 
 The project integrates computer vision, ultrasonic sensing, speech recognition, touch-based interaction, custom breathing cycles, and coordinated robotic movements.
 
-### [Midterm Project](./P01%20-%20Midterm%20Project/)
+## Skills and Technologies
 
-A practical demonstration of robotic motion control, face tracking, human-robot interaction, and sensor-driven responses using the SunFounder PiDog platform.
+- Python
+- Raspberry Pi 5 and Raspberry Pi OS
+- SunFounder PiDog and Robot HAT
+- Vilib and Computer Vision
+- SpeechRecognition, gTTS, and Pygame
+- Robotic Sensors and Actuators
+- Servo Calibration and Motion Control
+- SSH and Remote Robot Control
+- Human-Robot Interaction
+- Git and GitHub
 
-## Skills Developed
+## Learning Outcomes
 
-- Robotic hardware assembly and integration
-- Servo calibration and motion control
-- Embedded system configuration
-- Sensor integration and fallback mechanisms
-- Computer vision and face detection
-- Speech recognition and audio processing
-- Human-robot interaction
-- Python programming for robotics
-- Technical documentation and troubleshooting
-- Collaborative problem-solving
+- Assemble and integrate robotic hardware and software.
+- Configure embedded systems and calibrate robotic movements.
+- Implement sensor-driven behaviors and fallback mechanisms.
+- Apply computer vision and speech recognition to robotic applications.
+- Develop interactive AI-powered robotic solutions.
+- Strengthen technical documentation, troubleshooting, and collaborative problem-solving skills.
 
 ## Individual and Collaborative Work
 
-This portfolio includes both individual assignments and collaborative laboratory activities. Original implementations and third-party reference examples are distinguished within the corresponding project documentation.
+This portfolio includes individual assignments, collaborative laboratory activities, project documentation, source code, and multimedia demonstrations.
+
+Original implementations and third-party reference examples are distinguished within the corresponding project documentation.
 
 ## References
 
