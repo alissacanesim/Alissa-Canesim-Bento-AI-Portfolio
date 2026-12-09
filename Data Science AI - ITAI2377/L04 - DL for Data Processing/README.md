@@ -50,11 +50,6 @@ The image and audio samples are provided by Scikit-image and Librosa. The text a
 
 The video section requires uploading a sample video and updating the file path if necessary.
 
-## Files
-
-- [Jupyter Notebook](./L04-Deep-Learning-Data-Preprocessing.ipynb)
-- [Reflective Journal](./L04-Reflective-Journal.pdf)
-
 ## Attribution
 
 Completed individually as part of ITAI 2377 using an instructor-provided notebook template.
