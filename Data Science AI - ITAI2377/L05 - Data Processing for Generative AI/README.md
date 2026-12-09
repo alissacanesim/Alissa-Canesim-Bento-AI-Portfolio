@@ -58,11 +58,6 @@ Pre-trained models:
 
 Open the Jupyter Notebook in Google Colab and execute the cells sequentially. Internet access is required to download the dataset, dependencies, and pre-trained models.
 
-## Files
-
-- [Jupyter Notebook](./L05-Data-Preprocessing-for-Generative-AI.ipynb)
-- [Reflective Journal](./L05-Reflective-Journal.pdf)
-
 ## Attribution
 
 Completed individually as part of ITAI 2377 using an instructor-provided notebook template and pre-trained embedding models.
