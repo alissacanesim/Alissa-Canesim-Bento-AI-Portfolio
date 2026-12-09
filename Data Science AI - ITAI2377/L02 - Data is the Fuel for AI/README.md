@@ -48,10 +48,6 @@ Open the notebook in Google Colab and execute the cells sequentially.
 
 The Online Retail and BBC News datasets are accessed through the [course dataset repository](https://github.com/patitimoner/itai2377-datasets). CIFAR-10 is downloaded through TensorFlow/Keras and TorchVision.
 
-## Files
-
-- [Jupyter Notebook](./L02-Understanding-AI-Data-Types.ipynb)
-
 ## Attribution
 
 Completed individually as part of ITAI 2377 using instructor-provided materials and publicly available datasets.
