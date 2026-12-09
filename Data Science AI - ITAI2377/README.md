@@ -1,5 +1,5 @@
 
-# Data Science for AI and Robotics – ITAI 2377
+# Data Science AI – ITAI 2377
 
 ## Course Overview
 
