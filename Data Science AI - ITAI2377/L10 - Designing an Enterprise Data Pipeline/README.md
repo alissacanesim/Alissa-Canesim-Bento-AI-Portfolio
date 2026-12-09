@@ -72,10 +72,6 @@ Synthetic FreshMart order and weather data generated directly within the noteboo
 
 Open the notebook in Google Colab and execute the cells sequentially. The datasets, warehouse, feature table, and model registry are generated automatically.
 
-## Files
-
-- [Jupyter Notebook](./L10-Enterprise-Data-Pipeline.ipynb)
-
 ## Attribution
 
 Completed individually as part of ITAI 2377 using an instructor-provided notebook template.
