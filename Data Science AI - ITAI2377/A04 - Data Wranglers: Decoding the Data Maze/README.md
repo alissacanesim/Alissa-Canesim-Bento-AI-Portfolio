@@ -1,4 +1,3 @@
-
 # A04 – Data Wranglers: Decoding the Data Maze
 
 ## Overview
@@ -42,12 +41,6 @@ The proposed pipeline aims to improve data reliability, model robustness, traini
 ## Tools and Requirements
 
 This project focused on conceptual preprocessing design rather than code implementation. No model was trained, and no external dataset or programming dependencies were required.
-
-## Files
-
-- [Written Report](./A04-Written-Report.docx)
-- [Interactive Presentation](./A04-Presentation.html)
-- [Triage Room Activity](./A04-Triage-Room.docx)
 
 ## Attribution
 
