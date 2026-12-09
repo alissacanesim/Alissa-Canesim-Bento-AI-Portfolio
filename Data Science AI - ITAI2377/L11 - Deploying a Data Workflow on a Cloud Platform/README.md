@@ -67,10 +67,6 @@ Synthetic FreshMart sales data generated directly within the notebook.
 
 Open the notebook in Google Colab and execute the cells sequentially. No external datasets, cloud accounts, or access credentials are required.
 
-## Files
-
-- [Jupyter Notebook](./L11-Cloud-Data-Workflow.ipynb)
-
 ## Attribution
 
 Completed individually as part of ITAI 2377 using an instructor-provided notebook template.
