@@ -72,10 +72,6 @@ These benchmarks represent proposed evaluation targets rather than measured resu
 - AI safety and evaluation planning.
 - Collaborative project development.
 
-## Files
-
-- [TableSide Project Plan](./Midterm-TableSide-Project-Plan.pdf)
-
 ## Team
 
 Group 02Red Panda
