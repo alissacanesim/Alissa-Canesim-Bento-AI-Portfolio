@@ -18,7 +18,7 @@ It reflects my progression in both technical competencies and the critical evalu
 |---|---|
 | [Computer Vision – ITAI 1378](https://github.com/alissacanesim/Alissa-Canesim-Bento-AI-Portfolio/blob/main/Computer-Vision-ITAI1378) | Image processing, object detection, multimodal AI, and model evaluation. |
 | [AI Applications – ITAI 2372](https://github.com/alissacanesim/Alissa-Canesim-Bento-AI-Portfolio/blob/main/AI%20Applications%20-%20ITAI2372) | Real-world AI applications, case studies, ethics, and governance. |
-| [Database Theory and Design – ITSE 1346](./Database) | Relational database modeling, normalization, SQL, data integrity, and database implementation. |
+| [Database Theory and Design – ITSE 1346](./Database%20-%20ITSE%201346) | Relational database modeling, normalization, SQL, data integrity, and database implementation. |
 | [Data Science – ITAI 2377](https://github.com/alissacanesim/Alissa-Canesim-Bento-AI-Portfolio/blob/main/Data%20Science%20AI%20-%20ITAI2377) | Data analysis, preprocessing, visualization, data quality, and model evaluation. |
 | [Robotics – ITAI 2374](https://github.com/alissacanesim/Alissa-Canesim-Bento-AI-Portfolio/blob/main/Robot%20Operating%20Sys%20%26%20Plat%20-%20ITAI2374) | Hardware and software integration, sensors, autonomous navigation, and LLM integration. |
 
